@@ -1,0 +1,1 @@
+sistema de gestión de condominio en donde queremos registrar tanto los departamentos que hay como las torres como también la cantidad de estacionamientos y dueños de estacionamiento de departamento queremos saber quien es el dueño y quien arrienda, y queremos tener un control de las visitas que ingresan al condominio si usan o no usan estacionamiento y adonde se dirigen
