@@ -8,7 +8,7 @@
 
 <img width="1850" height="961" alt="image" src="https://github.com/user-attachments/assets/99113289-911e-418a-8b89-cbfe8d047bd6" />
 
-##lista de usuarios
+## lista de usuarios
 
 <img width="1861" height="978" alt="image" src="https://github.com/user-attachments/assets/bf519274-4c32-4727-ad4d-dbca399fbea8" />
 
@@ -24,3 +24,19 @@
 <img width="1723" height="992" alt="image" src="https://github.com/user-attachments/assets/bab54003-0127-4b9d-a01b-5db1e72698c7" />
 
 <img width="1818" height="979" alt="image" src="https://github.com/user-attachments/assets/5f0c0ef3-88e1-4fe6-a337-bbed96e6c2ba" />
+
+## editar usuario
+
+<img width="1793" height="966" alt="image" src="https://github.com/user-attachments/assets/c1674b7f-f910-46c6-9782-803a7501fb1b" />
+
+<img width="1813" height="899" alt="image" src="https://github.com/user-attachments/assets/57014d2b-bd03-4b2f-803a-88295bde6120" />
+
+## eliminar usuario
+
+<img width="1818" height="970" alt="image" src="https://github.com/user-attachments/assets/4541c25d-baea-4721-a158-d35db2927d45" />
+
+<img width="1825" height="956" alt="image" src="https://github.com/user-attachments/assets/cd8115c8-6a42-4544-a7d4-7a0e4d7fef0e" />
+
+<img width="1834" height="985" alt="image" src="https://github.com/user-attachments/assets/ab459be1-f3a4-43d5-8bb0-116e11fb5de9" />
+
+
